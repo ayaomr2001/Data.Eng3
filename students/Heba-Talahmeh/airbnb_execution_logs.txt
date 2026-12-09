@@ -1,0 +1,33 @@
+2026-12-09 10:40:49,380 - INFO - Streamlit application started successfully.
+2026-12-09 10:40:49,384 - INFO - One-Hot Encoding completed.
+2026-12-09 10:40:49,384 - INFO - Created encoded columns: 14
+2026-12-09 10:40:49,384 - INFO - Starting numerical scaling...
+2026-12-09 10:40:49,388 - INFO - Loading Airbnb dataset...
+2026-12-09 10:40:49,398 - INFO - Dataset loaded successfully.
+2026-12-09 10:40:49,398 - INFO - Original dataset shape: (48895, 16)
+2026-12-09 10:40:49,398 - INFO - Preprocessing pipeline started.
+2026-12-09 10:40:49,398 - INFO - Starting data cleaning...
+2026-12-09 10:40:49,473 - INFO - StandardScaler completed.
+2026-12-09 10:40:49,475 - INFO - Starting NLP preprocessing...
+2026-12-09 10:40:51,559 - INFO - Duplicate records removed: 0
+2026-12-09 10:40:51,847 - INFO - Invalid price records removed: 11
+2026-12-09 10:40:51,974 - INFO - Filled missing values in name: 16
+2026-12-09 10:40:52,060 - INFO - Filled missing values in host_name: 21
+2026-12-09 10:40:52,060 - INFO - Data cleaning completed.
+2026-12-09 10:40:52,060 - INFO - Starting feature engineering...
+2026-12-09 10:40:52,192 - INFO - Text cleaning completed.
+2026-12-09 10:40:52,192 - INFO - TF-IDF matrix shape: (48884, 100)
+2026-12-09 10:40:52,251 - INFO - Feature engineering completed.
+2026-12-09 10:40:52,251 - INFO - Starting categorical encoding...
+2026-12-09 10:40:52,273 - INFO - Preprocessing pipeline completed.
+2026-12-09 10:40:52,273 - INFO - Final dataset shape: (48884, 35)
+2026-12-09 10:40:52,505 - INFO - One-Hot Encoding completed.
+2026-12-09 10:40:52,506 - INFO - Created encoded columns: 14
+2026-12-09 10:40:52,506 - INFO - Starting numerical scaling...
+2026-12-09 10:40:52,566 - INFO - StandardScaler completed.
+2026-12-09 10:40:52,566 - INFO - Starting NLP preprocessing...
+2026-12-09 10:40:55,151 - INFO - Text cleaning completed.
+2026-12-09 10:40:55,151 - INFO - TF-IDF matrix shape: (48884, 100)
+2026-12-09 10:40:55,170 - INFO - Preprocessing pipeline completed.
+2026-12-09 10:40:55,170 - INFO - Final dataset shape: (48884, 35)
+2026-12-09 10:40:58,097 - INFO - Application displayed successfully.
