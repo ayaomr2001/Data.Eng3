@@ -115,3 +115,10 @@ The application follows these main steps:
 6. Scale numerical features.
 7. Clean listing names and apply TF-IDF text vectorization.
 8. Display visualizations, preprocessing results, and execution logs.
+
+
+## Live Demo
+
+You can access the deployed application here:
+
+https://nyc-airbnb-data-preparation-v5m58sweouvcxymgda2pjj.streamlit.app/
